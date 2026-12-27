@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: excref (slipbox cross-reference)
+# key: xr
+# --
+\\excref{${1:CamelCaseLabel}}$0

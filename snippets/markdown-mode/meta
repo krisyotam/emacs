@@ -1,0 +1,15 @@
+# -*- mode: snippet -*-
+# name: note frontmatter
+# key: meta
+# --
+---
+title: "${1:Title}"
+description: "${2:one-line description}"
+created: `(concat (format-time-string "%Y-%m-%dT%I:%M") (downcase (format-time-string "%p")))`
+updated: `(concat (format-time-string "%Y-%m-%dT%I:%M") (downcase (format-time-string "%p")))`
+status: "${3:$$(yas-choose-value '("Growing" "Rough" "Evergreen" "Abandoned"))}"
+certainty: "${4:$$(yas-choose-value '("certain" "likely" "possible" "unlikely" "remote"))}"
+importance: ${5:5}
+---
+
+$0
